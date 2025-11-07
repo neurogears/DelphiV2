@@ -1,0 +1,5 @@
+## Bonsai
+bin/
+obj/
+**/.bonsai/*
+!**/.bonsai/Bonsai.config
